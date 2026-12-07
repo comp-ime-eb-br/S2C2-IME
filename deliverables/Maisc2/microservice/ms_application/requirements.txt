@@ -26,11 +26,11 @@ cryptography==50.0.2
 cymem==2.0.8
 daphne==4.2.3
 defusedxml==0.8.0rc2
-Django==5.2.19
+Django==5.2.20
 django-bootstrap-v5==1.0.11
-django-cors-headers==4.3.1
-django-crispy-forms==2.1
-django-widget-tweaks==1.5.0
+django-cors-headers==4.9.0
+django-crispy-forms==2.7
+django-widget-tweaks==1.6.0
 djangorestframework==3.18.3
 hyperlink==21.0.0
 idna==3.20
